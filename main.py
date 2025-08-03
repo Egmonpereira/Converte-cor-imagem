@@ -11,7 +11,8 @@ def gray():
 
 def threshold():
     #carregar a imagem
-    image = cv2.imread('Eu_Rancho.jpg')
+    name = input("Nome do arquivo com a extensao: ")
+    image = cv2.imread(name)
     
     #converter a imagem para tons de cinza
     gray = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)
